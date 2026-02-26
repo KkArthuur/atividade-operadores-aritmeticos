@@ -1,0 +1,14 @@
+C:\Users\49037363857\Desktop\Workspace\LP\atividade-operadores-aritmeticos\bin\Debug\net9.0\atividade-operadores-aritmeticos.exe
+C:\Users\49037363857\Desktop\Workspace\LP\atividade-operadores-aritmeticos\bin\Debug\net9.0\atividade-operadores-aritmeticos.deps.json
+C:\Users\49037363857\Desktop\Workspace\LP\atividade-operadores-aritmeticos\bin\Debug\net9.0\atividade-operadores-aritmeticos.runtimeconfig.json
+C:\Users\49037363857\Desktop\Workspace\LP\atividade-operadores-aritmeticos\bin\Debug\net9.0\atividade-operadores-aritmeticos.dll
+C:\Users\49037363857\Desktop\Workspace\LP\atividade-operadores-aritmeticos\bin\Debug\net9.0\atividade-operadores-aritmeticos.pdb
+C:\Users\49037363857\Desktop\Workspace\LP\atividade-operadores-aritmeticos\obj\Debug\net9.0\atividade-operadores-aritmeticos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\49037363857\Desktop\Workspace\LP\atividade-operadores-aritmeticos\obj\Debug\net9.0\atividade-operadores-aritmeticos.AssemblyInfoInputs.cache
+C:\Users\49037363857\Desktop\Workspace\LP\atividade-operadores-aritmeticos\obj\Debug\net9.0\atividade-operadores-aritmeticos.AssemblyInfo.cs
+C:\Users\49037363857\Desktop\Workspace\LP\atividade-operadores-aritmeticos\obj\Debug\net9.0\atividade-operadores-aritmeticos.csproj.CoreCompileInputs.cache
+C:\Users\49037363857\Desktop\Workspace\LP\atividade-operadores-aritmeticos\obj\Debug\net9.0\atividade-operadores-aritmeticos.dll
+C:\Users\49037363857\Desktop\Workspace\LP\atividade-operadores-aritmeticos\obj\Debug\net9.0\refint\atividade-operadores-aritmeticos.dll
+C:\Users\49037363857\Desktop\Workspace\LP\atividade-operadores-aritmeticos\obj\Debug\net9.0\atividade-operadores-aritmeticos.pdb
+C:\Users\49037363857\Desktop\Workspace\LP\atividade-operadores-aritmeticos\obj\Debug\net9.0\atividade-operadores-aritmeticos.genruntimeconfig.cache
+C:\Users\49037363857\Desktop\Workspace\LP\atividade-operadores-aritmeticos\obj\Debug\net9.0\ref\atividade-operadores-aritmeticos.dll
