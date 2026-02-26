@@ -2,6 +2,7 @@ public static class Exercicio5
 {
     public static void Executar()
     {
+        Console.Clear();
         Console.WriteLine("Informe o valor da venda:");
         double valorVenda = double.Parse(Console.ReadLine()!);
  
